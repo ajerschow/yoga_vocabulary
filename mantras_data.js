@@ -211,6 +211,15 @@ const mantrasData = [
       "etym": "paścima (west/back of body) + uttāna (intense stretch).",
       "note": "Stretching the back (west side) of the body."
     },
+        {
+      "text": "जठरपरिवर्तनासन",
+      "transliteration": "jaṭharaparivartanāsana",
+      "translation": "Revolved Abdomen Pose",
+      "hindi": "जठरपरिवर्तनासन",
+      "etym": "Compound: jaṭhara (abdomen/belly) + parivartana (revolving/twisting) + āsana (posture).",
+      "note": "Gentle supine twist that massages the abdominal organs and supports spinal mobility."
+    },
+
     {
       "text": "जानुशीर्षासन",
       "transliteration": "jānuśīrṣāsana",
